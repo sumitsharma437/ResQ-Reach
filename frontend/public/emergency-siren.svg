@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 12 60 76">
+  <defs>
+    <linearGradient id="lamp" x2="1" y2="0.35" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b91d44"/>
+      <stop offset=".38" stop-color="#f92f57"/>
+      <stop offset="1" stop-color="#ff498f"/>
+    </linearGradient>
+    <linearGradient id="base" x2="1" y2="0.25" gradientUnits="objectBoundingBox">
+      <stop stop-color="#9a78bc"/>
+      <stop offset=".55" stop-color="#ca91e6"/>
+      <stop offset="1" stop-color="#f1c4ff"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffe98a"/>
+      <stop offset="1" stop-color="#ffb839"/>
+    </linearGradient>
+    <linearGradient id="glint" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff5fa" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff5fa" stop-opacity=".25"/>
+    </linearGradient>
+  </defs>
+  <path d="M10.8 24.2l7.2 7.2m16-14.5v9.3m23.1-2-7.2 7.2" fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-width="6"/>
+  <path d="m11 74.8 7.9-29.4c1.8-6.8 7.4-10.6 15.1-10.6s13.3 3.8 15.1 10.6L57 74.8Z" fill="url(#lamp)"/>
+  <ellipse cx="41.6" cy="44.4" rx="4.3" ry="4.9" fill="url(#glint)" transform="rotate(-22 41.6 44.4)"/>
+  <rect x="6" y="73.5" width="56" height="12.3" rx="2.5" fill="url(#base)"/>
+</svg>
